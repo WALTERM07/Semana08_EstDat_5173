@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Clases/Clases.csproj" Id="4f73fc3c-9a9c-4be2-9ef2-622fd320d90e" />
+  <Project Path="Ejecucion/Ejecucion.csproj" Id="e85fa559-cd5d-4223-9303-56f77057e450" />
+  <Project Path="GUI/GUI.csproj" Id="93ac07d6-67d9-4223-8ba9-5cbffbd7b8da" />
+</Solution>
